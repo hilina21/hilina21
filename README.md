@@ -1,16 +1,42 @@
-## Hi there 👋
+## Hi, I'm Hilina!
 
-<!--
-**hilina21/hilina21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Frontend Developer** with a strong interest in building clean, responsive, and user-friendly web applications.  
+I also work as an **Odoo Developer using Python**, where I contribute to business application development and customization.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+🛠️ Tech Stack
+
+# Frontend
+- HTML  
+- CSS  
+- JavaScript  
+- React  
+- Tailwind CSS  
+
+# ERP
+- Python (Odoo Development)
+
+# Databases
+- PostgreSQL  
+
+# Tools & Platforms
+- GitHub  
+- Docker  
+- VS Code  
+
+
+
+# Currently
+- Working as an **Odoo Developer** using Python  
+- Improving my frontend skills with **React** and **Tailwind CSS**
+- Learning best practices for real-world software development
+
+
+# Connect with Me
+- LinkedIn: https://www.linkedin.com/in/hilinanigatu/
+
+
+Thanks for visiting my profile!
+
+
